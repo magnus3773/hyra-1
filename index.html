@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="en">
+
+<head lang="en">
+    <meta http-equiv="content-type" content="text/html;charset=utf-8">
+    <title>SEKEN - Artificial Intelligence Startup HTML5 Template</title>
+    <!-- Framework CSS -->
+    <link rel="stylesheet" href="assets/blueprint-css/screen.css">
+    <link rel="stylesheet" href="assets/blueprint-css/print.css" media="print">
+    <!--[if lt IE 8]><link href="assets/blueprint-css/ie.css" type="text/css"<![endif]-->
+    <link rel="stylesheet" href="assets/blueprint-css/plugins/fancy-type/screen.css">
+    <style>
+        p,
+        table,
+        hr,
+        .box {
+            margin-bottom: 25px;
+        }
+
+        .box p {
+            margin-bottom: 10px;
+        }
+
+        .added1 {
+            background-color: #336600;
+            color: #FFFFFF;
+        }
+
+    </style>
+
+    <!-- Syntax Highlighter -->
+    <link rel="stylesheet" href="syntax-highlighter/styles/shCore.css" media="all">
+    <link rel="stylesheet" href="syntax-highlighter/styles/shThemeDefault.css" media="all">
+</head>
+
+
+<body>
+    <div class="container">
+
+        <h3 class="center alt">&ldquo;SEKEN&rdquo; Documentation by &ldquo;RRDevs&rdquo; v1.0</h3>
+
+        <hr>
+
+        <h1 class="center">&ldquo;SEKEN&rdquo;</h1>
+
+        <div class="borderTop">
+            <div class="span-6 colborder info prepend-1">
+                <p class="prepend-top">
+                    <strong>
+                        Created:09/11/2024<br>
+                        By: <a href="http://www.SEKEN.com">RRDevs</a><br>
+                        <br>
+                    </strong><strong><br>
+                    </strong>
+                </p>
+            </div><!-- end div .span-6 -->
+
+            <div class="span-12 last">
+                <p class="prepend-top append-0">Thank you for purchasing our template. If you have any questions that are beyond the scope of this help file, please contact our support. Thanks so much!</p>
+            </div>
+        </div><!-- end div .borderTop -->
+
+        <hr>
+
+        <h2 id="toc" class="alt">Table of Contents</h2>
+        <ol class="alpha">
+            <li><a href="#htmlStructure">HTML Structure</a></li>
+            <li><a href="#temp-components">Template Components</a></li>
+            <li><a href="#cssFiles">CSS Files and Structure</a></li>
+            <li><a href="#javascript">JavaScript</a></li>
+            <li><a href="#credits">Sources and Credits</a></li>
+
+            <li><a href="#php">PHP Code Explanation</a> <em class="quiet small">(If your template uses PHP)</em></li>
+            <li><a href="#">Flash</a> <em class="quiet small">(If your template uses Flash)</em></li>
+            <li><a href="#">API Usage</a> <em class="quiet small">(If your template uses an API)</em></li>
+            <li><a href="#">Any additional unique features that need an overview</a></li>
+        </ol>
+
+        <hr>
+
+        <h3 id="htmlStructure"><strong>A) HTML Structure</strong> - <a href="#toc">top</a></h3>
+        <p>Below is the general HTML structure of the landing page.<br>
+        </p>
+
+        <h4 id="front-html-structures"><strong>1) index.html File Structure</strong> - <a href="#toc">top</a></h4>
+
+        <p>The template page's layout consist of top that show the logo and main menu, hero section that show background image, beforecontent that show some amaizing content, about section contain about your some info & feature, service section contained all services, work section you can showcase your portfolio with awesome animation, skills section here you can add some skills, team section is for your team members, testimonial section here you can published your customer reviews, call to action this for call to action content, contact section here you can put your contact information & footer that show copyright information.</p>
+
+        <pre class="brush: html;" id="front-html-structure-pre">
+&lt;!DOCTYPE html>
+&lt;html class="no-js" lang="en">
+	&lt;head>
+		&lt;meta charset="utf-8">
+		&lt;meta http-equiv="x-ua-compatible" content="ie=edge">
+		&lt;meta name="viewport" content="width=device-width, initial-scale=1">
+		&lt;meta name="description" content="">
+
+		&lt;!-- Site Title -->
+		&lt;title>SEKEN - Artificial Intelligence Startup HTML5 Template&lt;/title>
+
+		&lt;!-- Place favicon.ico in the root directory -->
+		&lt;link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+		&lt;link rel="preconnect" href="https://fonts.googleapis.com">
+		&lt;link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		&lt;link href="https://fonts.googleapis.com/css2?family=Sofia&display=swap" rel="stylesheet">
+
+		&lt;!-- CSS here -->
+		&lt;link rel="stylesheet" href="assets/css/bootstrap.min.css">
+		&lt;link rel="stylesheet" href="assets/css/animate.min.css">
+		&lt;link rel="stylesheet" href="assets/css/odometer.min.css">
+		&lt;link rel="stylesheet" href="assets/css/swiper.min.css">
+		&lt;link rel="stylesheet" href="assets/css/vendor/magnific-popup.css">
+		&lt;link rel="stylesheet" href="assets/css/vendor/fontawesome-pro.css"> 
+		&lt;link rel="stylesheet" href="assets/css/vendor/spacing.css">
+		&lt;link rel="stylesheet" href="assets/css/vendor/custom-font.css">
+		&lt;link rel="stylesheet" href="assets/css/main.css">
+	&lt;/head>
+    
+    &lt;body>
+    &lt;!--[if lt IE 8]>
+        &lt;p class="browserupgrade">You are using an &lt;strong>outdated&lt;/strong> browser. Please &lt;a href="http://browsehappy.com/">upgrade your browser&lt;/a> to improve your experience.&lt;/p>
+    &lt;![endif]-->
+    
+	&lt;div id="preloader">
+		&lt;div class="preloader-close">x&lt;/div>
+		&lt;div class="sk-three-bounce">
+			&lt;div class="sk-child sk-bounce1">&lt;/div>
+			&lt;div class="sk-child sk-bounce2">&lt;/div>
+			&lt;div class="sk-child sk-bounce3">&lt;/div>
+		&lt;/div>
+	&lt;/div>
+
+	&lt;!-- ./ backtotop -->
+	&lt;div class="backtotop-wrap cursor-pointer">
+		&lt;svg class="backtotop-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+			&lt;path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+		&lt;/svg>
+	&lt;/div>
+	&lt;!-- ./ preloader -->
+        
+        &lt;header class="header">
+            
+        &lt;/header>&lt;!-- /.Main Header -->
+
+        &lt;div id="popup-search-box">
+            
+        &lt;/div>&lt;!-- /#popup-search-box -->
+
+		&lt;section class="banner-section">
+            
+        &lt;/section>&lt;!-- ./ banner-section -->
+        
+        &lt;section class="about-section">
+            
+        &lt;/section>&lt;!-- ./ about-section -->
+        
+        &lt;section class="choose-us-section">
+    
+        &lt;/section>&lt;!-- ./ choose-us-section -->
+
+        &lt;section class="service-section">
+    
+        &lt;/section>&lt;!-- ./ service-section -->
+        
+        &lt;section class="pricing-section">
+            
+        &lt;/section>&lt;!-- ./ pricing-section -->
+        
+        &lt;section class="testimonial-section">
+            
+        &lt;/section>&lt;!-- ./ testimonial-section -->
+        
+        &lt;section class="faq-section">
+            
+        &lt;/section>&lt;!-- ./faq-section -->
+        
+        &lt;section class="blog-section">
+            
+        &lt;/section>&lt;!-- ./blog-section -->
+        
+        &lt;section class="footer-section">
+            
+        &lt;/section>&lt;!-- ./footer-section -->
+
+		&lt;!-- JS here -->
+        &lt;script src="assets/js/vendor/jquary-3.6.0.min.js">&lt;/script>
+        &lt;script src="assets/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js">&lt;/script>
+        &lt;script src="assets/js/vendor/bootstrap-bundle.js">&lt;/script>
+        &lt;script src="assets/js/vendor/imagesloaded-pkgd.js">&lt;/script>
+        &lt;script src="assets/js/vendor/waypoints.min.js">&lt;/script>
+        &lt;script src="assets/js/vendor/venobox.min.js">&lt;/script>
+        &lt;script src="assets/js/vendor/odometer.min.js">&lt;/script>
+        &lt;script src="assets/js/vendor/meanmenu.js">&lt;/script>
+        &lt;script src="assets/js/vendor/smooth-scroll.js">&lt;/script>
+        &lt;script src="assets/js/vendor/jquery.isotope.js">&lt;/script>
+        &lt;script src="assets/js/vendor/wow.min.js">&lt;/script>
+        &lt;script src="assets/js/vendor/swiper.min.js">&lt;/script>
+        &lt;script src="assets/js/ajax-form.js">&lt;/script>
+        &lt;script src="assets/js/slider.js">&lt;/script>
+        &lt;script src="assets/js/main.js">&lt;/script>
+    &lt;/body>
+&lt;/html>
+        </pre>
+        <hr>
+
+
+        <h3 id="temp-components"><strong>B) Template Components</strong> - <a href="#toc">top</a></h3>
+        <p>The site is made of many sections like header, slider, testimonials, services and more...</p>
+
+        <h4 id="header"><strong>1) Header Section</strong> - <a href="#toc">top</a></h4>
+
+
+        <pre class="brush: html;">
+	
+&lt;header>
+&lt;div id="header-sticky" class="header header-1">
+	&lt;div class="container">
+		&lt;div class="mega__menu-wrapper p-relative">
+			&lt;div class="header__main">
+				&lt;div class="header__left">
+					&lt;div class="header__logo">
+						&lt;a href="index.html">
+							&lt;div class="logo">
+								&lt;img src="assets/imgs/logo/logo.png" alt="logo not found">
+							&lt;/div>
+						&lt;/a>
+					&lt;/div>
+				&lt;/div>
+				&lt;div class="header__middle header-1__middle">
+					&lt;div class="mean__menu-wrapper d-none d-xl-block">
+						&lt;div class="main-menu">
+							&lt;nav id="mobile-menu">
+								&lt;ul>
+									&lt;li>
+										&lt;a href="about-us.html">About Us&lt;/a>
+									&lt;/li>
+									&lt;li class="has-dropdown ">
+										&lt;a href="javascript:void(0)">Page&lt;/a>
+										&lt;ul class="submenu">
+											&lt;li>&lt;a href="team.html">team&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="team-details.html">team-details&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="project.html">project&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="project-details.html">project Details&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="testimonial.html">testimonial&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="pricing.html">pricing&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="cart.html">cart&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="wishlist.html">wishlist&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="checkout.html">checkout&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="shop.html">shop&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="shop-details.html">shop-details&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="faq.html">faq&lt;/a>&lt;/li>
+											&lt;li>&lt;a href="404.html">404 Page&lt;/a>&lt;/li>
+										&lt;/ul>
+									&lt;/li>
+									&lt;li>
+										&lt;a href="contact.html">Contact&lt;/a>
+									&lt;/li>
+								&lt;/ul>
+							&lt;/nav>
+						&lt;/div>
+					&lt;/div>
+				&lt;/div>
+				&lt;div class="header__right">
+					&lt;div class="header__action d-flex align-items-center">
+						&lt;div class="contact d-none d-md-inline-flex">
+							&lt;a href="contact.html">&lt;svg width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+								&lt;path d="M7.01172 8C8.94472 8 10.5117 6.433 10.5117 4.5C10.5117 2.567 8.94472 1 7.01172 1C5.07872 1 3.51172 2.567 3.51172 4.5C3.51172 6.433 5.07872 8 7.01172 8Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+								&lt;path d="M13.026 15C13.026 12.291 10.331 10.1 7.013 10.1C3.695 10.1 1 12.291 1 15" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+								&lt;/svg>
+								Login&lt;/a>
+						&lt;/div>
+						&lt;div class="header__btn-wrap d-none d-sm-inline-flex">
+							&lt;a href="contact.html" class="rr-btn rr-btn-bold">Join AI&lt;/a>
+						&lt;/div>
+						&lt;div class="header__hamburger ml-20 d-xl-none">
+							&lt;div class="sidebar__toggle">
+								&lt;button class="bar-icon">
+									&lt;span>&lt;/span>
+								&lt;/button>
+							&lt;/div>
+						&lt;/div>
+					&lt;/div>
+				&lt;/div>
+			&lt;/div>
+		&lt;/div>
+	&lt;/div>
+&lt;/div>
+&lt;/header>
+&lt;!-- /.Main Header -->
+</pre>
+
+
+        <hr>
+        <h4 id="slider"><strong>2) Banner</strong> - <a href="#toc">top</a></h4>
+        <br>
+        <pre class="brush: html;">
+			&lt;section class="banner-before">
+			&lt;div class="banner1__area heading-bg p-relative overflow-hidden z-1">
+				&lt;div class="banner1__shapes">
+					&lt;div class="banner1__shapes-shape-1">&lt;/div>
+					&lt;div class="banner1__shapes-shape-6 upDown">
+						&lt;img src="assets/imgs/shapes/hero-1-shape-1.png" alt="img not found">
+					&lt;/div>
+					&lt;div class="banner1__shapes-shape-8" data-background="assets/imgs/shapes/home-1-bg-shape.png">&lt;/div>
+				&lt;/div>
+				&lt;div class="container">
+					&lt;div class="row align-items-center">
+						&lt;div class="col-lg-9">
+							&lt;div class="banner-heading__wrapper hero">
+								&lt;h1 class="banner-heading__wrapper-title _split_text">Get to Know the Greatest &lt;br> Co-Pilot Globally&lt;/h1>
+								&lt;p class="banner-heading__wrapper-dec rr_title_anim">Platform to build and conversational chatbots without coding simply dumm printin &lt;br>
+									gravida condimentum tortor mollis luctus tellus ac efficitur.&lt;/p>
+							&lt;/div>
+							 &lt;div class="banner1__from-wrapper mt-60">
+								&lt;h6 class="banner1__from-wrapper-title">How can I help you?&lt;/h6>
+								&lt;div class="banner1__from-wrapper-box">
+									&lt;form action="#" class="rr-subscribe-form">
+										&lt;input class="form-control" type="email" name="email" placeholder="Open with an elaborate account">
+										&lt;input type="hidden" name="action" value="mailchimpsubscribe">
+										&lt;div class="clearfix">&lt;/div>
+									&lt;/form>
+									&lt;button class="rr-btn">&lt;i class="fa-solid fa-paper-plane">&lt;/i> Send&lt;/button>
+								&lt;/div>
+							 &lt;/div>
+						&lt;/div>
+						&lt;div class="col-lg-3">
+							&lt;div class="banner1__thumb ">
+								&lt;img class="img-custom-anim-left wow" src="assets/imgs/images/hero-img-1.png" alt="img not found">
+							&lt;/div>
+						&lt;/div>
+					&lt;/div>
+				&lt;/div>
+			&lt;/div>
+		&lt;/section>
+		&lt;!-- ./ Banner -->
+	
+</pre>
+
+        <hr>
+
+        <h4 id="services"><strong>3) About Section</strong> - <a href="#toc">top</a></h4>
+        <br>
+        <pre class="brush: html;">
+			&lt;section class="about__area section-space-top section-space-bottom-2">
+			&lt;div class="container">
+				&lt;div class="row align-items-center">
+					&lt;div class="col-lg-6">
+						&lt;div class="section__title-wrapper hero">
+							&lt;h2 class="section__title-wrapper-title _split_text">Leading Through Cutting - &lt;br> Edge Solutions.&lt;/h2>
+							&lt;p class="section__title-wrapper-dec rr_title_anim mt-20">Fusce interdum neque vehicula ligula interdum, condimentum maximus neque &lt;br> semper. Donec convallis risus vel ullamcorper laoreet. Pellentesque habitant morbi &lt;br> tristique senectus et netus et malesuada.&lt;/p>
+							&lt;a class="rr-btn btn-transparent mt-40" href="about-us.html">Explore Seken &lt;i class="fa-solid fa-angle-right">&lt;/i>&lt;/a>
+						&lt;/div>
+					&lt;/div>
+					&lt;div class="col-lg-6">
+						&lt;div class="about__img-wrapper">
+							&lt;div class="about__media">
+								&lt;div class="img-1 return">
+									&lt;img src="assets/imgs/about/about-img-1.png" alt="img not found">
+								&lt;/div>
+							&lt;/div>
+							&lt;div class="about__thumb-2">
+								&lt;div class="about__thumb return">
+									&lt;img src="assets/imgs/about/about-img-3.png" alt="img not found">
+								&lt;/div>
+							&lt;/div>
+						&lt;/div>
+					&lt;/div>
+					&lt;div class="about__searching-box">
+						&lt;div class="text">
+							&lt;img src="assets/imgs/icon/about-icon-1.png" alt="img not found">
+							&lt;p>Searching for a chatbot solution?&lt;/p>
+						&lt;/div>
+						&lt;a class="rr-btn" href="contact.html">Contact Us &lt;i class="fa-solid fa-angle-right">&lt;/i>&lt;/a>
+					&lt;/div>
+				&lt;/div>
+			&lt;/div>
+		&lt;/section>
+		&lt;!-- ./ about-section -->
+</pre>
+
+        <br>
+
+        <hr>
+
+        <h4 id="about"><strong>4) Choose-us Section</strong> - <a href="#toc">top</a></h4>
+        <br>
+        <pre class="brush: html;">
+			&lt;section class="choose-us__area section-space-bottom">
+			&lt;div class="container">
+				&lt;div class="row align-items-center">
+					&lt;div class="col-lg-6">
+						&lt;div class="choose-us__media-wrapper">
+							&lt;div class="choose-us__thumb">
+								&lt;div class="choose-us__thumb-img return">
+									&lt;img src="assets/imgs/images/choose-img-1.png" alt="img not fount">
+								&lt;/div>
+								&lt;div class="choose-us__thumb-img-2">
+									&lt;img src="assets/imgs/images/choose-img-2.png" alt="img not found">
+								&lt;/div>
+								&lt;div class="choose-us__thumb-img-3">
+									&lt;img src="assets/imgs/images/choose-img-3.png" alt="img not found">
+								&lt;/div>
+							&lt;/div>
+						&lt;/div>
+					&lt;/div>
+					&lt;div class="col-lg-6">
+						&lt;div class="choose-us__content-wrap">
+							&lt;div class="section__title-wrapper hero">
+								&lt;h2 class="section__title-wrapper-title _split_text">Incessantly Enhancing Its &lt;br> Capabilities.&lt;/h2>
+								&lt;p class="section__title-wrapper-dec rr_title_anim mt-20">Fusce interdum neque vehicula ligula interdum, condimentum maximus neque &lt;br> semper. Donec convallis risus vel ullamcorper laoreet. Pellentesque habitant morbi &lt;br> tristique senectus et netus et malesuada.&lt;/p>
+								&lt;div class="choose-us__list-item">
+									&lt;ul>
+										&lt;li class="rr_title_anim">&lt;img src="assets/imgs/icon/choose-icon-1.png" alt="img not found">Effortless guidance with AI Co-Pilot&lt;/li>
+									&lt;/ul>
+								&lt;/div>
+								&lt;a class="rr-btn btn-transparent mt-40" href="about-us.html">Explore Seken &lt;i class="fa-solid fa-angle-right">&lt;/i>&lt;/a>
+							&lt;/div>
+						&lt;/div>
+					&lt;/div>
+				&lt;/div>
+			&lt;/div>
+		&lt;/section>
+		&lt;!-- ./ Choose-us-section -->
+</pre>
+
+        <br>
+
+        <hr>
+
+        <h4 id="case-study"><strong>5) Service Section</strong> - <a href="#toc">top</a></h4>
+        <br>
+        <pre class="brush: html;">
+			&lt;section class="service__area section-space pastel-blue-bg fade-wrapper">
+                &lt;div class="container">
+                    &lt;div class="row">
+                        &lt;div class="section__title-wrapper text-center hero mb-45">
+                            &lt;h2 class="section__title-wrapper-title _split_text">Guided Steps with AI Co-Pilot&lt;/h2>
+                        &lt;/div>
+                    &lt;/div>
+                    &lt;div class="row mb-minus-30">
+                        &lt;div class="col-xl-4 col-lg-4 col-md-6">
+                            &lt;div class="service__item-2">
+                                &lt;div class="service__item mb-30 fade-top">
+                                    &lt;div class="service__bg-shape" data-background="assets/imgs/shapes/service-bg-shape.png">&lt;/div>
+                                    &lt;div class="service__item-icon">
+                                        &lt;img src="assets/imgs/icon/service-icon-1.png" alt="img not found">
+                                    &lt;/div>
+                                    &lt;div class="service__item-content">
+                                        &lt;h3 class="title">Data processing&lt;/h3>
+                                        &lt;p class="dec">Fusce interdum neque ligula interdum to condimental maximus neque sempe Donec zonvallis risus morbi senectus.&lt;/p>
+                                        &lt;a class="rr-btn btn-white" href="service.html">Read More &lt;i class="fa-solid fa-angle-right">&lt;/i>&lt;/a>
+                                    &lt;/div>
+                                &lt;/div>
+                            &lt;/div>
+                        &lt;/div>
+                        &lt;div class="col-xl-4 col-lg-4 col-md-6">
+                            &lt;div class="service__item-2">
+                                &lt;div class="service__item mb-30 fade-top">
+                                    &lt;div class="service__bg-shape" data-background="assets/imgs/shapes/service-bg-shape.png">&lt;/div>
+                                    &lt;div class="service__item-icon service__item-icon-2">
+                                        &lt;img src="assets/imgs/icon/service-icon-2.png" alt="img not found">
+                                    &lt;/div>
+                                    &lt;div class="service__item-content">
+                                        &lt;h3 class="title">Drafting a Response&lt;/h3>
+                                        &lt;p class="dec">Fusce interdum neque ligula interdum to condimental maximus neque sempe Donec zonvallis risus morbi senectus.&lt;/p>
+                                        &lt;a class="rr-btn btn-white" href="service.html">Read More &lt;i class="fa-solid fa-angle-right">&lt;/i>&lt;/a>
+                                    &lt;/div>
+                                &lt;/div>
+                            &lt;/div>
+                        &lt;/div>
+                        &lt;div class="col-xl-4 col-lg-4 col-md-6">
+                            &lt;div class="service__item-2">
+                                &lt;div class="service__item mb-30 fade-top">
+                                    &lt;div class="service__bg-shape" data-background="assets/imgs/shapes/service-bg-shape.png">&lt;/div>
+                                    &lt;div class="service__item-icon">
+                                        &lt;img src="assets/imgs/icon/service-icon-3.png" alt="img not found">
+                                    &lt;/div>
+                                    &lt;div class="service__item-content">
+                                        &lt;h3 class="title">Merging & execution&lt;/h3>
+                                        &lt;p class="dec">Fusce interdum neque ligula interdum to condimental maximus neque sempe Donec zonvallis risus morbi senectus.&lt;/p>
+                                        &lt;a class="rr-btn btn-white" href="service.html">Read More &lt;i class="fa-solid fa-angle-right">&lt;/i>&lt;/a>
+                                    &lt;/div>
+                                &lt;/div>
+                            &lt;/div>
+                            
+                        &lt;/div>
+                    &lt;/div>
+                &lt;/div>
+            &lt;/section>
+		&lt;!-- ./ Service-section -->
+</pre>
+
+        <br>
+
+        <hr>
+
+        <h4 id="consult"><strong>6) Pricing Section</strong> - <a href="#toc">top</a></h4>
+        <br>
+        <pre class="brush: html;">
+			&lt;section class="pricing pricing__area section-space">
+			&lt;div class="container">
+				&lt;div class="pricing__pricing-top mb-60">
+					&lt;div class="pricing__title-wrapper hero">
+						&lt;h2 class="pricing__title-wrapper-title _split_text">Custom Pricing Solutions For You&lt;/h2>
+						&lt;p class="pricing__title-wrapper-dec rr_title_anim">Fusce interdum neque ehicula ligula interdum condimentum maximus neque Donec &lt;br> convallis ullamcorper laoree pellentesque habitant morbi.&lt;/p>
+					&lt;/div>
+					&lt;div class="pricing__toggler_button mt-md-30 mt-sm-25 mt-xs-20 wow  fadeIn animated">
+						&lt;button id="monthly-btn" class="extra-p rr-btn btn-transparent active">Billed monthly&lt;/button>
+					&lt;/div>
+				&lt;/div>
+				&lt;div class="my_row">
+					&lt;div class="pricing_card">
+						&lt;div class="card_top">
+							&lt;img src="assets/imgs/images/pricing-img-1.png" alt="imf not found">
+						&lt;/div>
+						&lt;div class="card_middle card_middle-1">
+							&lt;ul>
+								&lt;li>Experience 12+ use cases&lt;/li>
+								&lt;li>Craft 1,000 AI words per month&lt;/li>
+							&lt;/ul>
+						&lt;/div>
+						&lt;div class="card_bottom card_bottom-1">
+							&lt;a class="meeting" href="#">Free Meeting&lt;/a>
+						&lt;/div>
+					&lt;/div>
+				&lt;/div>
+			&lt;/div>
+		&lt;/section>
+		&lt;!-- ./ Pricing-section -->
+</pre>
+
+        <br>
+
+        <hr>
+
+        <h4 id="testimonial"><strong>7) Faq Section</strong> - <a href="#toc">top</a></h4>
+        <br>
+        <pre class="brush: html;">
+			&lt;section class="faq__area ask-question p-relative overflow-hidden section-space">
+                &lt;div class="container">
+                    &lt;div class="row align-items-center">
+                        &lt;div class="col-lg-6">
+                            &lt;div class="section__title-wrapper hero mb-40">
+                                &lt;h2 class="section__title-wrapper-title _split_text">Common Questions & &lt;br> Solutions.&lt;/h2>
+                            &lt;/div>
+                            &lt;div class="ask-question__faq">
+                                &lt;div class="accordion" id="accordionExample">
+                                    &lt;div class="accordion-item ask-question__faq-item faq__item wow fadeInLeft animated" data-wow-delay=".3s">
+                                        &lt;h5 class="accordion-header" id="headingThree">
+                                            &lt;button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="true" aria-controls="collapseThree">
+                                                What is the time needed for a generation?
+                                            &lt;/button>
+                                        &lt;/h5>
+                                        &lt;div id="collapseThree" class="accordion-collapse collapse show" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                            &lt;div class="accordion-body">
+                                                &lt;p>Sed interdum ipsum fermentum, condimentum erat eget, egestas est. Etiam &lt;br>
+                                                    zel justo laoreet efficitu lectu tincidunt magna aliquam eros lorem rhoncus quis &lt;br>
+                                                    justo Sed non rutrum dolor. Vivamus ut placerat arcu. Donec dapibus sem a &lt;br>
+                                                    tellus pellentesque imperdiet arcu auctor.&lt;/p>
+                                            &lt;/div>
+                                        &lt;/div>
+                                    &lt;/div>
+                                &lt;/div>
+                            &lt;/div>
+                        &lt;/div>
+                        &lt;div class="col-lg-6">
+                            &lt;div class="faq__thumb-2">
+                                &lt;div class="faq__thumb return">
+                                    &lt;img src="assets/imgs/images/faq-img-1.png" alt="img not found">
+                                &lt;/div>
+                            &lt;/div>
+                        &lt;/div>
+                    &lt;/div>
+                &lt;/div>
+            &lt;/section>
+		&lt;!-- ./ Faq-section -->
+</pre>
+
+        <br>
+
+        <hr>
+
+        <h4 id="blog"><strong>8) Blog Section</strong> - <a href="#toc">top</a></h4>
+        <br>
+    <pre class="brush: html;">
+			&lt;section class="blog__area section-space pastel-blue-bg">
+			&lt;div class="container">
+				&lt;div class="row">
+					&lt;div class="col-12">
+						&lt;div class="space-between__wrapper hero mb-60">
+							&lt;h2 class="space-between__wrapper-title _split_text">The Latest Updates &lt;br> News & Blog.&lt;/h2>
+							&lt;a class="rr-btn" href="blog.html">View all Blog &lt;i class="fa-solid fa-angle-right">&lt;/i>&lt;/a>
+						&lt;/div>
+					&lt;/div>
+				&lt;/div>
+				&lt;div class="row mb-minus-30">
+					&lt;div class="col-xl-4 col-lg-4 col-md-6 col-sm-6">
+						&lt;div class="blog__right-border">
+							&lt;div class="blog__item mb-30">
+								&lt;div class="blog__item-details">
+									&lt;div class="blog__item-details-cta">
+										&lt;div class="man-img">
+											&lt;img src="assets/imgs/icon/blog-man-icon-1.png" alt="img not found">
+										&lt;/div>
+										&lt;div class="text">
+											&lt;h6 class="title">&lt;a href="#">Pelican Steve&lt;/a>&lt;/h6>
+											&lt;span class="position">Marketing Lead&lt;/span>
+										&lt;/div>
+									&lt;/div>
+									&lt;div class="date">&lt;i class="fa-solid fa-calendar-days">&lt;/i> May 06, 2024&lt;/div>
+								&lt;/div>
+								&lt;div class="blog__item-thumb-2">
+									&lt;div class="blog__item-thumb return">
+										&lt;img src="assets/imgs/blog/blog-img-1.png" alt="img not found">
+									&lt;/div>
+								&lt;/div>
+								&lt;h4 class="blog__item-title">&lt;a href="blog-details.html">The Future of Work: Exploring &lt;br> AI Co-Pilot.&lt;/a>&lt;/h4>
+							&lt;/div>
+						&lt;/div>
+					&lt;/div>
+				&lt;/div>
+			&lt;/div>
+		&lt;/section>
+		&lt;!-- ./ Blog-section -->
+
+
+        <hr>
+</pre>
+
+        <hr>
+        <h4 id="widget"><strong>14) Footer Section</strong> - <a href="#toc">top</a></h4>
+        <br>
+        <pre class="brush: html;">
+			&lt;footer class="footer-before">
+            &lt;section class="footer__area footer-1 pt-90 heading-bg overflow-hidden position-relative z-1">
+                &lt;div class="container">
+                    &lt;div class="row mb-minus-30 footer__wrap align-items-center">
+                        &lt;div class="col-lg-4 col-md-6 col-sm-6">
+                            &lt;div class="footer__widget">
+                                &lt;div class="footer__item">
+                                    &lt;div class="footer__item-icon">&lt;img src="assets/imgs/icon/footer-icon-1.png" alt="img not found">&lt;/div>
+                                    &lt;div class="footer__item-text">
+                                        &lt;span>Location:&lt;/span>
+                                        &lt;h5 class="title">&lt;a href="https://www.google.com/maps">265 Borough High St London SE1 &lt;br> United Kingdom.&lt;/a>&lt;/h5>
+                                    &lt;/div>
+                                &lt;/div>
+                            &lt;/div>
+                        &lt;/div>
+                        &lt;div class="col-lg-5 col-md-6 col-sm-6">
+                            &lt;div class="footer__widget footer__left-item-1">
+                                &lt;div class="footer__item">
+                                    &lt;div class="footer__item-icon">&lt;img src="assets/imgs/icon/footer-icon-1.png" alt="img not found">&lt;/div>
+                                    &lt;div class="footer__item-text">
+                                        &lt;span>Location:&lt;/span>
+                                        &lt;h5 class="title">&lt;a href="https://www.google.com/maps">161-165, 165 Borough High St &lt;br> London SE1 1HR.&lt;/a>&lt;/h5>
+                                    &lt;/div>
+                                &lt;/div>
+                            &lt;/div>
+                        &lt;/div>
+                        &lt;div class="col-lg-3 col-md-6 col-sm-6">
+                            &lt;div class="footer__widget footer__left-item-2">
+                                &lt;div class="footer__social">
+                                    &lt;a href="https://www.facebook.com/">&lt;i class="fab fa-facebook-f">&lt;/i>&lt;/a>
+                                &lt;/div>
+                            &lt;/div>
+                        &lt;/div>
+                    &lt;/div>
+                    &lt;div class="footer__seken-wrapper">
+                        &lt;div class="footer__seken-wrapper-seken">
+                            &lt;h4 class="footer-big-text end">SEKEN&lt;/h4>
+                        &lt;/div>
+                        &lt;div class="footer__seken-wrapper-media">
+                            &lt;img src="assets/imgs/shapes/footer-shape-1.png" alt="img not found">
+                        &lt;/div>
+                    &lt;/div>
+                &lt;/div>
+                &lt;div class="footer__bottom-wrapper">
+                    &lt;div class="container">
+                        &lt;div class="footer__bottom">
+                            &lt;div class="footer__copyright">
+                                &lt;p>© 2024 All Rights Reserved by &lt;a href="http://rrdevs.net">RRDevs&lt;/a>&lt;/p>
+                            &lt;/div>
+
+                            &lt;div class="footer__copyright-menu">
+                                &lt;ul>
+                                    &lt;li>&lt;a href="index.html">Home&lt;/a>&lt;/li>
+                                &lt;/ul>
+                            &lt;/div>
+                        &lt;/div>
+                    &lt;/div>
+                &lt;/div>
+            &lt;/section>
+        &lt;/footer>
+		&lt;!-- ./ footer-section -->
+</pre>
+
+        <br>
+
+        <p>&nbsp;</p>
+
+        <hr>
+        <h3 id="cssFiles"><strong>C) CSS Files and Structure</strong> - <a href="#toc">top</a></h3>
+        <p>These are the css files:</p>
+        <ol>
+            <li>animate.min.css</li>
+            <li>bootstrap.min.css</li>
+            <li>custom-font.css</li>
+            <li>fontawesome.min.css</li>
+            <li>magnific-popup</li>
+            <li>odometer.min.css</li>
+            <li>swiper.min.css</li>
+            <li>spacing</li>
+            <li>slick.css</li>
+            <li>slider.css</li>
+            <li>main.css </li>
+        </ol>
+
+
+        <p>&nbsp;</p>
+        <hr>
+
+        <h3 id="javascript"><strong>D) JavaScript</strong> - <a href="#toc">top</a></h3>
+
+        <p>This template use these Javascript files:</p>
+
+        <ol>
+            <li>jQuery<br>
+                jQuery is a Javascript library that greatly reduces the amount of code that you must write. jQuery use these javascript files:
+                <pre>
+                
+		easypiechart.min.js
+		gsap.js
+		isotope-docs.min.js
+		jquery.countdown.min.js
+		meanmenu.min
+		nice-select.min.js
+		parallax.min.js
+		parallax-scroll.js
+		ScrollSmoother.js
+		ScrollToPlugin.js
+		ScrollTrigger.js
+		slick.min.js
+		SplitText.js
+		swiper.min.js
+		waypoints.min.js
+		wow.js
+		ajax-form.js
+		bootstrap.bundle.min.js
+		jquery.appear.js
+		jquery-3.6.0.min.js
+		jquery-ui.min.js
+		magnific-popup.min.js
+		odometer.min.js
+		type.js
+		vanilla-tilt.js
+		main.js
+            </pre>
+                You can edit the contact.js files. for setting contact form
+                <br>
+                <br>
+            </li>
+        </ol>
+
+        <hr>
+
+        <h3 id="credits"><strong>F) Sources and Credits</strong> - <a href="#toc">top</a></h3>
+        <ol>
+            <li><a href="http://getbootstrap.com">Bootstrap v5.0.2</a></li>
+            <li><a href="https://kenwheeler.github.io/swiper/" target="_blank">Swiper Carousel</a></li>
+            <li><a href="https://wowjs.uk/" target="_blank">WOW JS</a></li>
+            <li><a href="http://veno.es/venobox/" target="_blank">VenoBox</a></li>
+            <li><a href="https://github.com/cferdinandi/smooth-scroll" target="_blank">Smooth Scroll</a></li>
+            <li><a href="https://github.com/pupunzi/jquery.mb.YTPlayer/wiki" target="_blank">YTPlayer</a></li>
+            <li><a href="http://plugins.jquery.com/ajaxchimp/" target="_blank">AjaxChimp</a></li>
+        </ol>
+        <p>
+
+            <hr>
+        <h3 id="php"><strong>G) PHP Code Explanation </strong> - <a href="#toc">top</a></h3>
+        <p>There are only one php code for contact page which is contact.php, open this file and change the email and subject on line 24 and line 27.
+            No need to edit other code unless you really want to.
+            <hr>
+        <p>Once again, thank you so much for purchasing this template. As I said at the beginning, I'd be glad to help you if you have any questions relating to this template. No guarantees, but I'll do my best to assist.</p>
+
+        <p class="append-bottom alt large"><strong>SEKEN</strong></p>
+        <p><a href="#toc">Go To Table of Contents</a></p>
+
+        <hr class="space">
+    </div>
+    <!-- end div .container -->
+    <script src="syntax-highlighter/scripts/shCore.js"></script>
+    <script src="syntax-highlighter/scripts/shBrushXml.js"></script>
+    <script src="syntax-highlighter/scripts/shBrushCss.js"></script>
+    <script src="syntax-highlighter/scripts/shBrushJScript.js"></script>
+    <script src="syntax-highlighter/scripts/shBrushPhp.js"></script>
+    <script>
+        SyntaxHighlighter.all()
+
+    </script>
+</body>
+
+</html>
